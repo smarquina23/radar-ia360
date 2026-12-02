@@ -1,0 +1,49 @@
+# Tema inspirado en la identidad de integratecnologia.es:
+# tipografía Exo 2, cian #2ec6ec, petróleo #0f87a5/#106a8e, marino #174962, fondos oscuros «espaciales».
+# Colores elegidos con contraste WCAG AA: el cian solo se usa sobre fondo oscuro.
+
+[theme]
+base = "light"
+primaryColor = "#106a8e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f9fc"
+textColor = "#333333"
+linkColor = "#106a8e"
+borderColor = "#d5e9f0"
+dataframeHeaderBackgroundColor = "#e6f6fb"
+font = "ExoIntegra, sans-serif"
+headingFont = "ExoIntegra, sans-serif"
+headingFontWeights = [900, 800, 700, 700, 600, 600]
+baseFontSize = 16
+baseRadius = "0.7rem"
+buttonRadius = "full"
+showWidgetBorder = true
+blueColor = "#106a8e"
+greenColor = "#00936f"
+
+[[theme.fontFaces]]
+family = "ExoIntegra"
+url = "app/static/Exo2-latin.woff2"
+weight = "100 900"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#0b1d2e"
+secondaryBackgroundColor = "#13304a"
+textColor = "#dcf1f8"
+primaryColor = "#2ec6ec"
+linkColor = "#2ec6ec"
+borderColor = "#1f4562"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 20
+enableStaticServing = true
+
+[runner]
+magicEnabled = false
+
+[browser]
+gatherUsageStats = false

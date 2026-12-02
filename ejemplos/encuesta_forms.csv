@@ -1,0 +1,9 @@
+Marca temporal;Nombre;Área;¿Qué tarea te quita más tiempo y crees que podría hacerse mejor?
+01/12/2026 9:12;Raquel;Talento y Formación;Cada vez que termina un curso de la Technology School pasamos los certificados a mano: rellenamos una plantilla por alumno con nombre, horas y notas sacadas del Excel. Son unos 300 certificados al mes entre dos personas.
+01/12/2026 9:40;Iván;Servicios y Sistemas IT (CAU);En el CAU escribimos a mano el informe mensual de servicio de cada cliente (unos 40 clientes): sacamos datos de la herramienta de tickets, hacemos gráficos en Excel y redactamos conclusiones. Cada informe lleva unas 3 horas.
+01/12/2026 10:05;Sara;Marketing y Comunicación;Para cada cliente de marketing hacemos el informe mensual de campañas copiando métricas de Google Ads, LinkedIn y Analytics a un PowerPoint. Son 25 clientes y nos lleva medio día cada uno.
+01/12/2026 10:31;Óscar;Soluciones de negocio (ERP/CRM);En las implantaciones de Business Central documentamos a mano los requisitos que salen de las reuniones con el cliente. Luego hay que pasarlos a especificación funcional. Cada proyecto tiene 10-15 reuniones.
+01/12/2026 11:02;Beatriz;Consultoría;En los planes de igualdad analizamos a mano los datos retributivos de cada empresa cliente en Excel para el registro salarial y redactamos el diagnóstico. Unos 8 planes al mes, 2 días cada uno.
+01/12/2026 11:20;Carlos;Finanzas y Administración;Las notas de gastos de los consultores llegan como fotos de tickets por email y las revisamos y metemos a mano. Unas 600 al mes.
+01/12/2026 12:45;Lucía;Personas (RRHH);Muchos compañeros preguntan por su plan de formación, el convenio y el teletrabajo, y la información está en varios PDFs y en la intranet pero nadie la encuentra.
+01/12/2026 13:10;Marcos;Software Solutions;Revisamos a mano el código de cada pull request para comprobar estándares básicos de nomenclatura y seguridad antes de la revisión de un senior. Son unas 80 PR a la semana.

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64">
+  <g transform="translate(32 32)">
+    <circle r="27" fill="none" stroke="#2ec6ec" stroke-width="2.5" opacity="0.35"/>
+    <circle r="18" fill="none" stroke="#2ec6ec" stroke-width="2.5" opacity="0.6"/>
+    <circle r="9" fill="none" stroke="#2ec6ec" stroke-width="2.5"/>
+    <path d="M0 0 L0 -27 A27 27 0 0 1 23.4 -13.5 Z" fill="#2ec6ec" opacity="0.28"/>
+    <line x1="0" y1="0" x2="23.4" y2="-13.5" stroke="#2ec6ec" stroke-width="2.5" stroke-linecap="round"/>
+    <circle r="3.5" fill="#ffffff"/>
+    <circle cx="11" cy="-19" r="3" fill="#ffffff"/>
+  </g>
+  <text x="70" y="30" font-family="'Segoe UI', Arial, sans-serif" font-weight="900" font-size="22" fill="#ffffff" letter-spacing="1">RADAR IA360</text>
+  <text x="71" y="50" font-family="'Segoe UI', Arial, sans-serif" font-weight="500" font-size="13" fill="#2ec6ec" letter-spacing="0.5">Integra · Mapa IA</text>
+</svg>
